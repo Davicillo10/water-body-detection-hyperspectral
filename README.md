@@ -31,5 +31,4 @@ Undergraduate thesis developed in the Systems Engineering program at Universidad
 [Read the full thesis document here](https://docs.google.com/document/d/10SOyemYqQFhoOHBitdshkwnH0gNl032O0I9iL9DJtXE/edit?usp=sharing)
 
 ## Authors
-Jesús David Navarro Rodríguez
-Luis Angel Bustamante Castro
+Jesús David Navarro Rodríguez and Luis Angel Bustamante Castro
